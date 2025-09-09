@@ -1,0 +1,6 @@
+Django==5.2.6
+pip-tools==7.5.0
+
+python-dotenv==1.1.1
+
+django-redis==6.0.0
